@@ -1,0 +1,7 @@
+**
+!requirements.txt
+!main.py
+!schemas/
+!schemas/**/*.py
+!services/
+!services/**/*.py

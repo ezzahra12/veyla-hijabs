@@ -1,0 +1,15 @@
+$fond: #faf7f4;
+$texte: #2d2525;
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: $fond;
+  color: $texte;
+}
+
+main {
+  max-width: 50rem;
+  margin-inline: auto;
+  padding: 3rem 1.5rem;
+}

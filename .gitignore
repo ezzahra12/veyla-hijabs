@@ -1,0 +1,48 @@
+# Variables locales et secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.npmrc
+.pypirc
+.m2/settings.xml
+
+# Java / Maven
+target/
+*.class
+
+# Angular / Node.js
+node_modules/
+dist/
+out-tsc/
+.angular/
+coverage/
+npm-debug.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Docker (surcharges locales)
+compose.override.yml
+compose.override.yaml
+docker-compose.override.yml
+docker-compose.override.yaml
+
+# Éditeurs et système
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db

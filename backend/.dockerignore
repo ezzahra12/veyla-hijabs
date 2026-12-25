@@ -1,0 +1,10 @@
+**
+!pom.xml
+!src/
+!src/**
+**/.env*
+**/secrets/
+**/*.pem
+**/*.key
+**/*.p12
+**/*.jks
